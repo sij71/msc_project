@@ -1,0 +1,62 @@
+LOG CLEANING SUMMARY
+============================================================
+
+PFSENSE CONFIG LOGS (firewall filterlog entries only)
+------------------------------------------------------------
+  config1_firewall_filtered.log
+  config2_firewall_filtered.log
+  config3_firewall_filtered.log
+  config4_firewall_filtered.log
+  config5_firewall_filtered.log
+
+SNORT ALERT LOGS (attack SIDs 1000001-1000008 only)
+------------------------------------------------------------
+  config1_attack1_attack_only.txt
+  config1_attack1_all_clean.txt
+  config1_attack2_attack_only.txt
+  config1_attack2_all_clean.txt
+  config1_attack3_attack_only.txt
+  config1_attack3_all_clean.txt
+  config1_attack4_attack_only.txt
+  config1_attack4_all_clean.txt
+  config1_attack5_attack_only.txt
+  config1_attack5_all_clean.txt
+  config1_attack6_attack_only.txt
+  config1_attack6_all_clean.txt
+  config1_attack7_attack_only.txt
+  config1_attack7_all_clean.txt
+  config1_attack8_attack_only.txt
+  config1_attack8_all_clean.txt
+  config3_attack_only.txt
+  config3_all_clean.txt
+
+
+CONFIG 1 DETECTION SUMMARY
+------------------------------------------------------------
+Attack Type                      SID        Alerts   Status
+------------------------------------------------------------
+1      SYN_Port_Scan             1000001    120      Detected
+2      FIN_Stealth_Scan          1000002    61       Detected
+3      SYN_Flood_DoS             1000003    176      Detected
+4      ICMP_Flood_DoS            1000004    23       Detected
+5      SSH_Brute_Force           1000005    3        Detected
+6      FTP_Brute_Force           1000006    4        Detected
+7      VLAN_Hopping              1000007    3        Detected
+8      Telnet_Brute_Force        1000008    69       Detected
+
+
+CONFIG 3 DETECTION SUMMARY
+------------------------------------------------------------
+SID        Type                      Alerts  
+------------------------------------------------------------
+1000001    SYN_Port_Scan             51      
+1000003    SYN_Flood_DoS             8       
+1000004    ICMP_Flood_DoS            34      
+1000006    FTP_Brute_Force           1       
+1000008    Telnet_Brute_Force        1       
+
+
+ATTACK TYPES NOT DETECTED IN CONFIG 3:
+  - FIN_Stealth_Scan (SID 1000002)
+  - SSH_Brute_Force (SID 1000005)
+  - VLAN_Hopping (SID 1000007)
